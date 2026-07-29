@@ -1,6 +1,0 @@
-# libhamscrest-java packaging license d/copyright contains
-# symlink. The license information copied verbatim.
-jtreg8 binary: copyright-refers-to-symlink-license usr/share/common-licenses/GPL
-
-# jtreg uses old style GPL license
-jtreg8 binary: old-fsf-address-in-copyright-file

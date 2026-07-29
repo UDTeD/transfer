@@ -1,9 +1,0 @@
-org.openjdk.asmtools
-org.openjdk.asmtools.asmutils
-org.openjdk.asmtools.common
-org.openjdk.asmtools.jasm
-org.openjdk.asmtools.jcdec
-org.openjdk.asmtools.jcoder
-org.openjdk.asmtools.jdec
-org.openjdk.asmtools.jdis
-org.openjdk.asmtools.util

@@ -1,1 +1,0 @@
-../python3-pandas-lib/AUTHORS.md

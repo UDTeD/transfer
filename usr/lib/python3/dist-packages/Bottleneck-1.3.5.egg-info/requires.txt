@@ -1,5 +1,0 @@
-
-[doc]
-gitpython
-numpydoc
-sphinx

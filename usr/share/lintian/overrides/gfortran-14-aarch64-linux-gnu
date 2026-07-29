@@ -1,2 +1,0 @@
-gfortran-14-aarch64-linux-gnu binary: hardening-no-pie
-gfortran-14-aarch64-linux-gnu binary: missing-prerequisite-for-gfortran-module

@@ -1,9 +1,0 @@
-Document: libasmtools-java
-Title: API JavaDoc for libasmtools-java
-Author: The authors of libasmtools-java
-Abstract: This is the API JavaDoc for libasmtools-java
-Section: Programming/Java
-
-Format: HTML
-Index: /usr/share/doc/libasmtools-java/api
-Files: /usr/share/doc/libasmtools-java/api/*.html

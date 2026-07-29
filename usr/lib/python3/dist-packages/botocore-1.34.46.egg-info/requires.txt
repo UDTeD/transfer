@@ -1,7 +1,0 @@
-
-[:python_version < "3.10"]
-
-[:python_version >= "3.10"]
-
-[crt]
-awscrt==0.19.19
