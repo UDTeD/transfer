@@ -1,0 +1,27 @@
+--------------- jtreg console summary for hotspot ---------------
+Test results: passed: 3,106; skipped: 69; excluded: 36; did not match keywords: 75; did not meet platform requirements: 206
+[debian/tests/jtreg-autopkgtest.sh] nothing to cleanup
+Unable to compare jtreg results: no build jtreport found for hotspot/arm64.
+Reason: '/usr/share/doc/openjdk-21-jre-headless//test-arm64/jtreport-hotspot.tar.gz' does not exist.
+--------------- jtreg console summary for langtools ---------------
+Test results: passed: 4,432; skipped: 1; excluded: 12; did not match keywords: 1; did not meet platform requirements: 1
+[debian/tests/jtreg-autopkgtest.sh] nothing to cleanup
+Unable to compare jtreg results: no build jtreport found for hotspot/arm64.
+Reason: '/usr/share/doc/openjdk-21-jre-headless//test-arm64/jtreport-hotspot.tar.gz' does not exist.
+--------------- jtreg console summary for jaxp ---------------
+Test results: passed: 501; did not meet platform requirements: 1
+[debian/tests/jtreg-autopkgtest.sh] nothing to cleanup
+Unable to compare jtreg results: no build jtreport found for hotspot/arm64.
+Reason: '/usr/share/doc/openjdk-21-jre-headless//test-arm64/jtreport-hotspot.tar.gz' does not exist.
+--------------- jtreg console summary for jdk ---------------
+
+(xfwm4:1525387): dbind-WARNING **: 13:56:58.015: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+
+(xfwm4:1525387): xfwm4-WARNING **: 13:56:58.709: Another compositing manager is running on screen 0
+
+(xfwm4:1525387): xfwm4-WARNING **: 13:56:58.711: Failed to connect to session manager: Failed to connect to the session manager: SESSION_MANAGER environment variable not defined
+Test results: passed: 6,499; skipped: 106; excluded: 38; did not match keywords: 37; did not meet module requirements: 3; did not meet platform requirements: 90
+[debian/tests/jtreg-autopkgtest.sh] nothing to cleanup
+Unable to compare jtreg results: no build jtreport found for hotspot/arm64.
+Reason: '/usr/share/doc/openjdk-21-jre-headless//test-arm64/jtreport-hotspot.tar.gz' does not exist.
+Killed

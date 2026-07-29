@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>com.google.guava</groupId>
+	<artifactId>guava-parent</artifactId>
+	<version>debian</version>
+	<packaging>pom</packaging>
+	<name>Guava Maven Parent</name>
+	<description>Parent for guava artifacts</description>
+	<properties>
+		<!-- Override this with -Dtest.include="**/SomeTest.java" on the CLI -->
+		<test.include>%regex[.*.class]</test.include>
+		<truth.version>1.1.3</truth.version>
+		<maven-javadoc-plugin.version>3.4.1</maven-javadoc-plugin.version>
+		<javac.version>9+181-r4173-1</javac.version>
+		<!-- Empty for all JDKs but 9-12 -->
+		<maven-javadoc-plugin.additionalJOptions>
+		</maven-javadoc-plugin.additionalJOptions>
+		<maven-source-plugin.version>3.2.1</maven-source-plugin.version>
+		<project.build.outputTimestamp>2023-06-08T22:27:07Z</project.build.outputTimestamp>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<test.add.opens>
+		</test.add.opens>
+		
+			<debian.hasPackageVersion/>
+		
+			<debian.mavenRules>s/com.google.code.google-collections/com.google.guava/ s/google-collect/guava/ s/jar/bundle/ s/.*/debian/ * *,
+		s/com.google.collections/com.google.guava/ s/google-collections/guava/ s/jar/bundle/ s/.*/debian/ * *,
+		com.google.guava guava-parent pom s/.*/debian/ * *,
+		com.google.guava guava s/jar/bundle/ s/.*/debian/ * *</debian.mavenRules>
+		
+			<debian.originalVersion>32.0.1-jre</debian.originalVersion>
+		
+			<debian.package>libguava-java</debian.package>
+	</properties>
+	<modules>
+		<module>guava</module>
+		<module>guava-bom</module>
+		<module>guava-gwt</module>
+		<module>guava-testlib</module>
+		<module>guava-tests</module>
+	</modules>
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>org.jsr-305</groupId>
+				<artifactId>jsr305</artifactId>
+				<version>0.x</version>
+			</dependency>
+			<dependency>
+				<groupId>com.google.errorprone</groupId>
+				<artifactId>error_prone_annotations</artifactId>
+				<version>debian</version>
+			</dependency>
+			<dependency>
+				<groupId>junit</groupId>
+				<artifactId>junit</artifactId>
+				<version>4.x</version>
+				<scope>test</scope>
+			</dependency>
+			<dependency>
+				<groupId>com.google.jimfs</groupId>
+				<artifactId>jimfs</artifactId>
+				<version>debian</version>
+				<scope>test</scope>
+			</dependency>
+			<dependency>
+				<groupId>com.google.truth</groupId>
+				<artifactId>truth</artifactId>
+				<version>debian</version>
+				<scope>test</scope>
+				<exclusions>
+					<exclusion>
+						<!-- use the guava we're building. -->
+						<groupId>com.google.guava</groupId>
+						<artifactId>guava</artifactId>
+					</exclusion>
+				</exclusions>
+			</dependency>
+			<dependency>
+				<groupId>com.google.truth.extensions</groupId>
+				<artifactId>truth-java8-extension</artifactId>
+				<version>debian</version>
+				<scope>test</scope>
+				<exclusions>
+					<exclusion>
+						<!-- use the guava we're building. -->
+						<groupId>com.google.guava</groupId>
+						<artifactId>guava</artifactId>
+					</exclusion>
+				</exclusions>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+</project>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>org.testng</groupId>
+	<artifactId>testng</artifactId>
+	<version>7.5</version>
+	<packaging>jar</packaging><properties>
+		
+			<debian.com.beust.jcommander.originalVersion>1.82</debian.com.beust.jcommander.originalVersion>
+		
+			<debian.com.google.inject.guice.originalVersion>5.1.0</debian.com.google.inject.guice.originalVersion>
+		
+			<debian.junit.junit.originalVersion>4.13.2</debian.junit.junit.originalVersion>
+		
+			<debian.org.apache.ant.ant.originalVersion>1.10.12</debian.org.apache.ant.ant.originalVersion>
+		
+			<debian.org.assertj.assertj-core.originalVersion>2.3.0</debian.org.assertj.assertj-core.originalVersion>
+		
+			<debian.org.slf4j.slf4j-api.originalVersion>1.7.36</debian.org.slf4j.slf4j-api.originalVersion>
+		
+			<debian.org.yaml.snakeyaml.originalVersion>1.33</debian.org.yaml.snakeyaml.originalVersion>
+		
+			<debian.originalVersion>7.5</debian.originalVersion>
+		
+			<debian.package>libtestng7-java</debian.package>
+	</properties>
+	
+	<dependencies>
+		<dependency>
+			<groupId>com.beust</groupId>
+			<artifactId>jcommander</artifactId>
+			<version>debian</version>
+			<scope>compile</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.google.inject</groupId>
+			<artifactId>guice</artifactId>
+			<version>debian</version>
+			<scope>compile</scope>
+		</dependency>
+		<dependency>
+			<groupId>junit</groupId>
+			<artifactId>junit</artifactId>
+			<version>4.x</version>
+			<scope>compile</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.apache.ant</groupId>
+			<artifactId>ant</artifactId>
+			<version>debian</version>
+			<scope>compile</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.assertj</groupId>
+			<artifactId>assertj-core</artifactId>
+			<version>debian</version>
+			<scope>compile</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.slf4j</groupId>
+			<artifactId>slf4j-api</artifactId>
+			<version>debian</version>
+			<scope>compile</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.yaml</groupId>
+			<artifactId>snakeyaml</artifactId>
+			<version>1.x</version>
+			<scope>compile</scope>
+		</dependency>
+	</dependencies>
+</project>

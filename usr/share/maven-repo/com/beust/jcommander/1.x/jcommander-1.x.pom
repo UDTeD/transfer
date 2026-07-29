@@ -1,0 +1,16 @@
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.beust</groupId>
+  <artifactId>jcommander</artifactId>
+  <version>1.x</version>
+  <properties>
+    <debian.package>libjcommander-java</debian.package>
+  </properties>
+  <distributionManagement>
+    <relocation>
+      <groupId>com.beust</groupId>
+      <artifactId>jcommander</artifactId>
+      <version>debian</version>
+    </relocation>
+  </distributionManagement>
+</project>

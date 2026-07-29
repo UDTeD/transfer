@@ -1,0 +1,4 @@
+# Does not link otherwise
+clang-18: embedded-library usr/lib/llvm-18/bin/clang: libjsoncpp
+# expected
+clang-18: executable-not-elf-or-script *usr/lib/llvm-18/share/clang/bash-autocomplete.sh*

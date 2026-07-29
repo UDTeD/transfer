@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>junit</groupId>
+	<artifactId>junit</artifactId>
+	<version>4.13.2</version>
+	<packaging>jar</packaging>
+	<name>JUnit</name>
+	<description>JUnit is a unit testing framework for Java, created by Erich Gamma and Kent Beck.</description>
+	<properties>
+		<jdkVersion>1.5</jdkVersion>
+		<surefireVersion>2.19.1</surefireVersion>
+		<hamcrestVersion>1.3</hamcrestVersion>
+		<enforcerPluginVersion>1.4</enforcerPluginVersion>
+		<jarPluginVersion>2.6</jarPluginVersion>
+		<javadocPluginVersion>2.10.3</javadocPluginVersion>
+		<project.build.sourceEncoding>ISO-8859-1</project.build.sourceEncoding>
+		<arguments>
+		</arguments>
+		<gpg.keyname>67893CC4</gpg.keyname>
+		
+			<debian.hasPackageVersion/>
+		
+			<debian.mavenRules>junit junit jar s/4\..*/4.x/ * *</debian.mavenRules>
+		
+			<debian.org.hamcrest.hamcrest-core.originalVersion>1.3</debian.org.hamcrest.hamcrest-core.originalVersion>
+		
+			<debian.org.hamcrest.hamcrest-library.originalVersion>1.3</debian.org.hamcrest.hamcrest-library.originalVersion>
+		
+			<debian.originalVersion>4.13.2</debian.originalVersion>
+		
+			<debian.package>junit4</debian.package>
+	</properties>
+	<dependencies>
+		<dependency>
+			<groupId>org.hamcrest</groupId>
+			<artifactId>hamcrest</artifactId>
+			<version>debian</version>
+		</dependency>
+	</dependencies>
+</project>

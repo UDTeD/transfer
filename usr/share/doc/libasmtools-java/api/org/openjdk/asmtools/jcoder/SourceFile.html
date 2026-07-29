@@ -1,0 +1,414 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>SourceFile</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=UTF8">
+<meta name="dc.created" content="2023-02-06">
+<meta name="description" content="declaration: package: org.openjdk.asmtools.jcoder, class: SourceFile">
+<meta name="generator" content="javadoc/ClassWriterImpl">
+<link rel="stylesheet" type="text/css" href="../../../../stylesheet.css" title="Style">
+<link rel="stylesheet" type="text/css" href="../../../../script-dir/jquery-ui.min.css" title="Style">
+<link rel="stylesheet" type="text/css" href="../../../../jquery-ui.overrides.css" title="Style">
+<script type="text/javascript" src="../../../../script.js"></script>
+<script type="text/javascript" src="../../../../script-dir/jquery-3.6.0.min.js"></script>
+<script type="text/javascript" src="../../../../script-dir/jquery-ui.min.js"></script>
+</head>
+<body class="class-declaration-page">
+<script type="text/javascript">var evenRowColor = "even-row-color";
+var oddRowColor = "odd-row-color";
+var tableTab = "table-tab";
+var activeTableTab = "active-table-tab";
+var pathtoroot = "../../../../";
+loadScripts(document, 'script');</script>
+<noscript>
+<div>JavaScript is disabled on your browser.</div>
+</noscript>
+<div class="flex-box">
+<header role="banner" class="flex-header">
+<nav role="navigation">
+<!-- ========= START OF TOP NAVBAR ======= -->
+<div class="top-nav" id="navbar-top">
+<div class="skip-nav"><a href="#skip-navbar-top" title="Skip navigation links">Skip navigation links</a></div>
+<ul id="navbar-top-firstrow" class="nav-list" title="Navigation">
+<li><a href="../../../../index.html">Overview</a></li>
+<li><a href="package-summary.html">Package</a></li>
+<li class="nav-bar-cell1-rev">Class</li>
+<li><a href="package-tree.html">Tree</a></li>
+<li><a href="../../../../index-all.html">Index</a></li>
+<li><a href="../../../../help-doc.html#class">Help</a></li>
+</ul>
+</div>
+<div class="sub-nav">
+<div>
+<ul class="sub-nav-list">
+<li>Summary:&nbsp;</li>
+<li>Nested&nbsp;|&nbsp;</li>
+<li><a href="#field-summary">Field</a>&nbsp;|&nbsp;</li>
+<li><a href="#constructor-summary">Constr</a>&nbsp;|&nbsp;</li>
+<li><a href="#method-summary">Method</a></li>
+</ul>
+<ul class="sub-nav-list">
+<li>Detail:&nbsp;</li>
+<li><a href="#field-detail">Field</a>&nbsp;|&nbsp;</li>
+<li><a href="#constructor-detail">Constr</a>&nbsp;|&nbsp;</li>
+<li><a href="#method-detail">Method</a></li>
+</ul>
+</div>
+<div class="nav-list-search"><label for="search-input">SEARCH:</label>
+<input type="text" id="search-input" value="search" disabled="disabled">
+<input type="reset" id="reset-button" value="reset" disabled="disabled">
+</div>
+</div>
+<!-- ========= END OF TOP NAVBAR ========= -->
+<span class="skip-nav" id="skip-navbar-top"></span></nav>
+</header>
+<div class="flex-content">
+<main role="main">
+<!-- ======== START OF CLASS DATA ======== -->
+<div class="header">
+<div class="sub-title"><span class="package-label-in-type">Package</span>&nbsp;<a href="package-summary.html">org.openjdk.asmtools.jcoder</a></div>
+<h1 title="Class SourceFile" class="title">Class SourceFile</h1>
+</div>
+<div class="inheritance" title="Inheritance Tree"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">java.lang.Object</a>
+<div class="inheritance">org.openjdk.asmtools.jcoder.SourceFile</div>
+</div>
+<section class="class-description" id="class-description">
+<dl class="notes">
+<dt>All Implemented Interfaces:</dt>
+<dd><code><a href="../jasm/Constants.html" title="interface in org.openjdk.asmtools.jasm">Constants</a></code>, <code><a href="../jasm/RuntimeConstants.html" title="interface in org.openjdk.asmtools.jasm">RuntimeConstants</a></code></dd>
+</dl>
+<hr>
+<div class="type-signature"><span class="modifiers">public class </span><span class="element-name type-name-label">SourceFile</span>
+<span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
+implements <a href="../jasm/Constants.html" title="interface in org.openjdk.asmtools.jasm">Constants</a></span></div>
+<div class="block">An input stream for java programs. The stream treats either "\n", "\r" or "\r\n" as the
+ end of a line, it always returns \n. It also parses UNICODE characters expressed as
+ ￿. However, if it sees "\\", the second slash cannot begin a unicode sequence. It
+ keeps track of the current position in the input stream.
+
+ An position consists of: ((linenr &lt;&lt; OFFSETBITS) | offset) this means that both
+ the line number and the exact offset into the file are encoded in each postion
+ value.<p></div>
+</section>
+<section class="summary">
+<ul class="summary-list">
+<!-- =========== FIELD SUMMARY =========== -->
+<li>
+<section class="field-summary" id="field-summary">
+<h2>Field Summary</h2>
+<div class="caption"><span>Fields</span></div>
+<div class="summary-table three-column-summary">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Field</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color"><code>static final <a href="../util/I18NResourceBundle.html" title="class in org.openjdk.asmtools.util">I18NResourceBundle</a></code></div>
+<div class="col-second even-row-color"><code><a href="#i18n" class="member-name-link">i18n</a></code></div>
+<div class="col-last even-row-color">&nbsp;</div>
+<div class="col-first odd-row-color"><code>int</code></div>
+<div class="col-second odd-row-color"><code><a href="#nerrors" class="member-name-link">nerrors</a></code></div>
+<div class="col-last odd-row-color">
+<div class="block">The number of errors and warnings</div>
+</div>
+<div class="col-first even-row-color"><code>int</code></div>
+<div class="col-second even-row-color"><code><a href="#nwarnings" class="member-name-link">nwarnings</a></code></div>
+<div class="col-last even-row-color">&nbsp;</div>
+</div>
+<div class="inherited-list">
+<h3 id="fields-inherited-from-class-org.openjdk.asmtools.jasm.Constants">Fields inherited from interface&nbsp;org.openjdk.asmtools.jasm.<a href="../jasm/Constants.html" title="interface in org.openjdk.asmtools.jasm">Constants</a></h3>
+<code><a href="../jasm/Constants.html#ATT_ALL">ATT_ALL</a>, <a href="../jasm/Constants.html#ATT_CODE">ATT_CODE</a>, <a href="../jasm/Constants.html#CS_BINARY">CS_BINARY</a>, <a href="../jasm/Constants.html#CS_COMPILED">CS_COMPILED</a>, <a href="../jasm/Constants.html#CS_NOTFOUND">CS_NOTFOUND</a>, <a href="../jasm/Constants.html#CS_PARSED">CS_PARSED</a>, <a href="../jasm/Constants.html#CS_SOURCE">CS_SOURCE</a>, <a href="../jasm/Constants.html#CS_UNDECIDED">CS_UNDECIDED</a>, <a href="../jasm/Constants.html#CS_UNDEFINED">CS_UNDEFINED</a>, <a href="../jasm/Constants.html#EOF">EOF</a>, <a href="../jasm/Constants.html#F_DEBUG">F_DEBUG</a>, <a href="../jasm/Constants.html#F_DEPENDENCIES">F_DEPENDENCIES</a>, <a href="../jasm/Constants.html#F_DUMP">F_DUMP</a>, <a href="../jasm/Constants.html#F_OPTIMIZE">F_OPTIMIZE</a>, <a href="../jasm/Constants.html#F_VERBOSE">F_VERBOSE</a>, <a href="../jasm/Constants.html#F_WARNINGS">F_WARNINGS</a>, <a href="../jasm/Constants.html#MAXFILESIZE">MAXFILESIZE</a>, <a href="../jasm/Constants.html#MAXLINENUMBER">MAXLINENUMBER</a>, <a href="../jasm/Constants.html#OFFSETBITS">OFFSETBITS</a>, <a href="../jasm/Constants.html#TC_ARRAY">TC_ARRAY</a>, <a href="../jasm/Constants.html#TC_BOOLEAN">TC_BOOLEAN</a>, <a href="../jasm/Constants.html#TC_BYTE">TC_BYTE</a>, <a href="../jasm/Constants.html#TC_CHAR">TC_CHAR</a>, <a href="../jasm/Constants.html#TC_CLASS">TC_CLASS</a>, <a href="../jasm/Constants.html#TC_DOUBLE">TC_DOUBLE</a>, <a href="../jasm/Constants.html#TC_ERROR">TC_ERROR</a>, <a href="../jasm/Constants.html#TC_FLOAT">TC_FLOAT</a>, <a href="../jasm/Constants.html#TC_INT">TC_INT</a>, <a href="../jasm/Constants.html#TC_LONG">TC_LONG</a>, <a href="../jasm/Constants.html#TC_METHOD">TC_METHOD</a>, <a href="../jasm/Constants.html#TC_NULL">TC_NULL</a>, <a href="../jasm/Constants.html#TC_SHORT">TC_SHORT</a>, <a href="../jasm/Constants.html#TC_VOID">TC_VOID</a>, <a href="../jasm/Constants.html#TM_ARRAY">TM_ARRAY</a>, <a href="../jasm/Constants.html#TM_BOOLEAN">TM_BOOLEAN</a>, <a href="../jasm/Constants.html#TM_BYTE">TM_BYTE</a>, <a href="../jasm/Constants.html#TM_CHAR">TM_CHAR</a>, <a href="../jasm/Constants.html#TM_CLASS">TM_CLASS</a>, <a href="../jasm/Constants.html#TM_DOUBLE">TM_DOUBLE</a>, <a href="../jasm/Constants.html#TM_ERROR">TM_ERROR</a>, <a href="../jasm/Constants.html#TM_FLOAT">TM_FLOAT</a>, <a href="../jasm/Constants.html#TM_INT">TM_INT</a>, <a href="../jasm/Constants.html#TM_INT32">TM_INT32</a>, <a href="../jasm/Constants.html#TM_INTEGER">TM_INTEGER</a>, <a href="../jasm/Constants.html#TM_LONG">TM_LONG</a>, <a href="../jasm/Constants.html#TM_METHOD">TM_METHOD</a>, <a href="../jasm/Constants.html#TM_NULL">TM_NULL</a>, <a href="../jasm/Constants.html#TM_NUM32">TM_NUM32</a>, <a href="../jasm/Constants.html#TM_NUM64">TM_NUM64</a>, <a href="../jasm/Constants.html#TM_NUMBER">TM_NUMBER</a>, <a href="../jasm/Constants.html#TM_REAL">TM_REAL</a>, <a href="../jasm/Constants.html#TM_REFERENCE">TM_REFERENCE</a>, <a href="../jasm/Constants.html#TM_SHORT">TM_SHORT</a>, <a href="../jasm/Constants.html#TM_VOID">TM_VOID</a></code></div>
+<div class="inherited-list">
+<h3 id="fields-inherited-from-class-org.openjdk.asmtools.jasm.RuntimeConstants">Fields inherited from interface&nbsp;org.openjdk.asmtools.jasm.<a href="../jasm/RuntimeConstants.html" title="interface in org.openjdk.asmtools.jasm">RuntimeConstants</a></h3>
+<code><a href="../jasm/RuntimeConstants.html#ACC_ABSTRACT">ACC_ABSTRACT</a>, <a href="../jasm/RuntimeConstants.html#ACC_ANNOTATION">ACC_ANNOTATION</a>, <a href="../jasm/RuntimeConstants.html#ACC_BRIDGE">ACC_BRIDGE</a>, <a href="../jasm/RuntimeConstants.html#ACC_ENUM">ACC_ENUM</a>, <a href="../jasm/RuntimeConstants.html#ACC_FINAL">ACC_FINAL</a>, <a href="../jasm/RuntimeConstants.html#ACC_INTERFACE">ACC_INTERFACE</a>, <a href="../jasm/RuntimeConstants.html#ACC_MANDATED">ACC_MANDATED</a>, <a href="../jasm/RuntimeConstants.html#ACC_MODULE">ACC_MODULE</a>, <a href="../jasm/RuntimeConstants.html#ACC_NAMES">ACC_NAMES</a>, <a href="../jasm/RuntimeConstants.html#ACC_NATIVE">ACC_NATIVE</a>, <a href="../jasm/RuntimeConstants.html#ACC_NONE">ACC_NONE</a>, <a href="../jasm/RuntimeConstants.html#ACC_OPEN">ACC_OPEN</a>, <a href="../jasm/RuntimeConstants.html#ACC_PRIVATE">ACC_PRIVATE</a>, <a href="../jasm/RuntimeConstants.html#ACC_PROTECTED">ACC_PROTECTED</a>, <a href="../jasm/RuntimeConstants.html#ACC_PUBLIC">ACC_PUBLIC</a>, <a href="../jasm/RuntimeConstants.html#ACC_STATIC">ACC_STATIC</a>, <a href="../jasm/RuntimeConstants.html#ACC_STATIC_PHASE">ACC_STATIC_PHASE</a>, <a href="../jasm/RuntimeConstants.html#ACC_STRICT">ACC_STRICT</a>, <a href="../jasm/RuntimeConstants.html#ACC_SUPER">ACC_SUPER</a>, <a href="../jasm/RuntimeConstants.html#ACC_SYNCHRONIZED">ACC_SYNCHRONIZED</a>, <a href="../jasm/RuntimeConstants.html#ACC_SYNTHETIC">ACC_SYNTHETIC</a>, <a href="../jasm/RuntimeConstants.html#ACC_TRANSIENT">ACC_TRANSIENT</a>, <a href="../jasm/RuntimeConstants.html#ACC_TRANSITIVE">ACC_TRANSITIVE</a>, <a href="../jasm/RuntimeConstants.html#ACC_VARARGS">ACC_VARARGS</a>, <a href="../jasm/RuntimeConstants.html#ACC_VOLATILE">ACC_VOLATILE</a>, <a href="../jasm/RuntimeConstants.html#DEPRECATED_ATTRIBUTE">DEPRECATED_ATTRIBUTE</a>, <a href="../jasm/RuntimeConstants.html#SPLIT_VERIFIER_CFV">SPLIT_VERIFIER_CFV</a>, <a href="../jasm/RuntimeConstants.html#SYNTHETIC_ATTRIBUTE">SYNTHETIC_ATTRIBUTE</a></code></div>
+</section>
+</li>
+<!-- ======== CONSTRUCTOR SUMMARY ======== -->
+<li>
+<section class="constructor-summary" id="constructor-summary">
+<h2>Constructor Summary</h2>
+<div class="caption"><span>Constructors</span></div>
+<div class="summary-table two-column-summary">
+<div class="table-header col-first">Constructor</div>
+<div class="table-header col-last">Description</div>
+<div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E(org.openjdk.asmtools.common.Tool,java.io.DataInputStream,java.lang.String,java.io.PrintWriter)" class="member-name-link">SourceFile</a><wbr>(<a href="../common/Tool.html" title="class in org.openjdk.asmtools.common">Tool</a>&nbsp;tool,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/DataInputStream.html" title="class or interface in java.io" class="external-link">DataInputStream</a>&nbsp;dataInputStream,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;inputFileName,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/PrintWriter.html" title="class or interface in java.io" class="external-link">PrintWriter</a>&nbsp;out)</code></div>
+<div class="col-last even-row-color">&nbsp;</div>
+</div>
+</section>
+</li>
+<!-- ========== METHOD SUMMARY =========== -->
+<li>
+<section class="method-summary" id="method-summary">
+<h2>Method Summary</h2>
+<div id="method-summary-table">
+<div class="table-tabs" role="tablist" aria-orientation="horizontal"><button id="method-summary-table-tab0" role="tab" aria-selected="true" aria-controls="method-summary-table.tabpanel" tabindex="0" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table', 3)" class="active-table-tab">All Methods</button><button id="method-summary-table-tab2" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab2', 3)" class="table-tab">Instance Methods</button><button id="method-summary-table-tab4" role="tab" aria-selected="false" aria-controls="method-summary-table.tabpanel" tabindex="-1" onkeydown="switchTab(event)" onclick="show('method-summary-table', 'method-summary-table-tab4', 3)" class="table-tab">Concrete Methods</button></div>
+<div id="method-summary-table.tabpanel" role="tabpanel">
+<div class="summary-table three-column-summary" aria-labelledby="method-summary-table-tab0">
+<div class="table-header col-first">Modifier and Type</div>
+<div class="table-header col-second">Method</div>
+<div class="table-header col-last">Description</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#closeInp()" class="member-name-link">closeInp</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#error(int,java.lang.String)" class="member-name-link">error</a><wbr>(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#error(int,java.lang.String,java.lang.Object)" class="member-name-link">error</a><wbr>(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#error(int,java.lang.String,java.lang.Object,java.lang.Object)" class="member-name-link">error</a><wbr>(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg2)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#error(int,java.lang.String,java.lang.Object,java.lang.Object,java.lang.Object)" class="member-name-link">error</a><wbr>(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg2,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg3)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Issue an error</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#error(java.lang.String)" class="member-name-link">error</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#error(java.lang.String,java.lang.Object)" class="member-name-link">error</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#flushErrors()" class="member-name-link">flushErrors</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Flush outstanding errors</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getInputFileName()" class="member-name-link">getInputFileName</a>()</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#lineNumber()" class="member-name-link">lineNumber</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#lineNumber(int)" class="member-name-link">lineNumber</a><wbr>(int&nbsp;pos)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#output(java.lang.String)" class="member-name-link">output</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;msg)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Output a string.</div>
+</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#outputln(java.lang.String)" class="member-name-link">outputln</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;msg)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
+<div class="block">Output a string.</div>
+</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#read()" class="member-name-link">read</a>()</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#trace(java.lang.String)" class="member-name-link">trace</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;message)</code></div>
+<div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+<div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>void</code></div>
+<div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#traceln(java.lang.String)" class="member-name-link">traceln</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;message)</code></div>
+<div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">&nbsp;</div>
+</div>
+</div>
+</div>
+<div class="inherited-list">
+<h3 id="methods-inherited-from-class-java.lang.Object">Methods inherited from class&nbsp;java.lang.<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></h3>
+<code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#clone()" title="class or interface in java.lang" class="external-link">clone</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#equals(java.lang.Object)" title="class or interface in java.lang" class="external-link">equals</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#finalize()" title="class or interface in java.lang" class="external-link">finalize</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#getClass()" title="class or interface in java.lang" class="external-link">getClass</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#hashCode()" title="class or interface in java.lang" class="external-link">hashCode</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notify()" title="class or interface in java.lang" class="external-link">notify</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#notifyAll()" title="class or interface in java.lang" class="external-link">notifyAll</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#toString()" title="class or interface in java.lang" class="external-link">toString</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait()" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long)" title="class or interface in java.lang" class="external-link">wait</a>, <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html#wait(long,int)" title="class or interface in java.lang" class="external-link">wait</a></code></div>
+</section>
+</li>
+</ul>
+</section>
+<section class="details">
+<ul class="details-list">
+<!-- ============ FIELD DETAIL =========== -->
+<li>
+<section class="field-details" id="field-detail">
+<h2>Field Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="nerrors">
+<h3>nerrors</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">nerrors</span></div>
+<div class="block">The number of errors and warnings</div>
+</section>
+</li>
+<li>
+<section class="detail" id="nwarnings">
+<h3>nwarnings</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">nwarnings</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="i18n">
+<h3>i18n</h3>
+<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="../util/I18NResourceBundle.html" title="class in org.openjdk.asmtools.util">I18NResourceBundle</a></span>&nbsp;<span class="element-name">i18n</span></div>
+</section>
+</li>
+</ul>
+</section>
+</li>
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<li>
+<section class="constructor-details" id="constructor-detail">
+<h2>Constructor Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="&lt;init&gt;(org.openjdk.asmtools.common.Tool,java.io.DataInputStream,java.lang.String,java.io.PrintWriter)">
+<h3>SourceFile</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="element-name">SourceFile</span><wbr><span class="parameters">(<a href="../common/Tool.html" title="class in org.openjdk.asmtools.common">Tool</a>&nbsp;tool,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/DataInputStream.html" title="class or interface in java.io" class="external-link">DataInputStream</a>&nbsp;dataInputStream,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;inputFileName,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/PrintWriter.html" title="class or interface in java.io" class="external-link">PrintWriter</a>&nbsp;out)</span></div>
+</section>
+</li>
+</ul>
+</section>
+</li>
+<!-- ============ METHOD DETAIL ========== -->
+<li>
+<section class="method-details" id="method-detail">
+<h2>Method Details</h2>
+<ul class="member-list">
+<li>
+<section class="detail" id="getInputFileName()">
+<h3>getInputFileName</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">getInputFileName</span>()</div>
+</section>
+</li>
+<li>
+<section class="detail" id="closeInp()">
+<h3>closeInp</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">closeInp</span>()</div>
+</section>
+</li>
+<li>
+<section class="detail" id="read()">
+<h3>read</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">read</span>()
+         throws <span class="exceptions"><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></span></div>
+<dl class="notes">
+<dt>Throws:</dt>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/io/IOException.html" title="class or interface in java.io" class="external-link">IOException</a></code></dd>
+</dl>
+</section>
+</li>
+<li>
+<section class="detail" id="lineNumber(int)">
+<h3>lineNumber</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">lineNumber</span><wbr><span class="parameters">(int&nbsp;pos)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="lineNumber()">
+<h3>lineNumber</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">lineNumber</span>()</div>
+</section>
+</li>
+<li>
+<section class="detail" id="flushErrors()">
+<h3>flushErrors</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">flushErrors</span>()</div>
+<div class="block">Flush outstanding errors</div>
+</section>
+</li>
+<li>
+<section class="detail" id="output(java.lang.String)">
+<h3>output</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">output</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;msg)</span></div>
+<div class="block">Output a string. This can either be an error message or something for debugging.
+ This should be used instead of print.</div>
+</section>
+</li>
+<li>
+<section class="detail" id="outputln(java.lang.String)">
+<h3>outputln</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">outputln</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;msg)</span></div>
+<div class="block">Output a string. This can either be an error message or something for debugging.
+ This should be used instead of println.</div>
+</section>
+</li>
+<li>
+<section class="detail" id="error(int,java.lang.String,java.lang.Object,java.lang.Object,java.lang.Object)">
+<h3>error</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">error</span><wbr><span class="parameters">(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg2,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg3)</span></div>
+<div class="block">Issue an error</div>
+</section>
+</li>
+<li>
+<section class="detail" id="error(int,java.lang.String,java.lang.Object,java.lang.Object)">
+<h3>error</h3>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">error</span><wbr><span class="parameters">(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg2)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="error(int,java.lang.String,java.lang.Object)">
+<h3>error</h3>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">error</span><wbr><span class="parameters">(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="error(int,java.lang.String)">
+<h3>error</h3>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">error</span><wbr><span class="parameters">(int&nbsp;where,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="error(java.lang.String)">
+<h3>error</h3>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">error</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="error(java.lang.String,java.lang.Object)">
+<h3>error</h3>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">error</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;err,
+ <a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&nbsp;arg1)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="trace(java.lang.String)">
+<h3>trace</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">trace</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;message)</span></div>
+</section>
+</li>
+<li>
+<section class="detail" id="traceln(java.lang.String)">
+<h3>traceln</h3>
+<div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">traceln</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;message)</span></div>
+</section>
+</li>
+</ul>
+</section>
+</li>
+</ul>
+</section>
+<!-- ========= END OF CLASS DATA ========= -->
+</main>
+<footer role="contentinfo">
+<hr>
+<p class="legal-copy"><small>
+           
+            </small></p>
+</footer>
+</div>
+</div>
+</body>
+</html>
