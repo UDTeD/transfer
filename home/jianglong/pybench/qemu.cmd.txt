@@ -1,0 +1,1 @@
+qemu-aarch64  -plugin /home/jianglong/qemu/build/contrib/plugins/libhotblocks.so,inline=on -d plugin -D tm.log --
