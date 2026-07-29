@@ -1,0 +1,1 @@
+/etc/java-25-openjdk/security/policy/README.txt
